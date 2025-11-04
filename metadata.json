@@ -1,0 +1,5 @@
+{
+  "name": "YatraGo",
+  "description": "A travel comparison app that finds the cheapest train, bus, and plane tickets across various booking platforms, redirecting you to the best deals.",
+  "requestFramePermissions": []
+}
